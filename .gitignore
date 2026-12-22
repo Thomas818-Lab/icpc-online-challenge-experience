@@ -1,0 +1,5 @@
+solver
+solver.exe
+solver_diag
+solver_diag.exe
+*.o
